@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Budget App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>My Monthly Budget</h1>
+    <label>Income</label>
+    <input type="number" id="income" value="1670">
+    <label>Food</label>
+    <input type="number" id="food" value="500">
+    <label>Transport</label>
+    <input type="number" id="transport" value="200">
+    <label>Rent</label>
+    <input type="number" id="rent" value="0">
+    <label>Airtime</label>
+    <input type="number" id="airtime" value="100">
+    <label>Add Other Expense</label>
+    <input type="text" id="expenseName" placeholder="e.g. Soap">
+    <input type="number" id="expenseAmount" placeholder="Amount">
+    <button onclick="addExpense()" style="background: #333; margin-top: 10px;">Add Expense</button>
+    <ul id="expenseList"></ul>
+    <button onclick="calculate()">Calculate</button>
+    <h2 id="result">Money Left: </h2>
+    <h3 id="savings">Savings (20%): </h3>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
